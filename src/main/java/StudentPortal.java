@@ -1,4 +1,4 @@
-public class StudentPortal {
+ class StudentPortal {
 
     public static void getStudentDetails() {
         String name = "Tharini";
