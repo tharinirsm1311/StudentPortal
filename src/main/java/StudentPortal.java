@@ -1,6 +1,6 @@
  class StudentPortal {
 
-    public static String getStudentDetails() {
+    public static void main(String[] args){
         return "Tharini - 25124064 - Computer Science";
     }
 }
